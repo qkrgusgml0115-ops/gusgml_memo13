@@ -1,0 +1,32 @@
+:root {
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --teal: #2d9c8a;
+  --teal-deep: #1f7a6b;
+  --page: #e8efe9;
+  --page-2: #dfe8e4;
+  --bs-body-font-family: var(--font-body);
+  --bs-body-color: #1c2422;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background:
+    linear-gradient(165deg, var(--page) 0%, var(--page-2) 55%, #d4e0db 100%);
+  background-attachment: fixed;
+}
+
+h1,
+.h5,
+.navbar-brand,
+.display-6 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}

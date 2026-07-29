@@ -1,0 +1,151 @@
+.app-shell {
+  position: relative;
+}
+
+.bg-glow {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 70% 50% at 15% 10%, rgba(45, 156, 138, 0.2), transparent 55%),
+    radial-gradient(ellipse 60% 45% at 90% 18%, rgba(232, 145, 90, 0.14), transparent 50%),
+    radial-gradient(ellipse 50% 40% at 50% 100%, rgba(90, 120, 180, 0.12), transparent 55%);
+}
+
+.app-navbar {
+  position: relative;
+  z-index: 2;
+  background: linear-gradient(120deg, #1f7a6b 0%, #2d9c8a 55%, #3aaf9a 100%);
+}
+
+.brand-mark {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.55rem;
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 1.1rem;
+}
+
+.text-teal {
+  color: var(--teal) !important;
+}
+
+.btn-teal {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--teal);
+  --bs-btn-border-color: var(--teal);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--teal-deep);
+  --bs-btn-hover-border-color: var(--teal-deep);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--teal-deep);
+  --bs-btn-active-border-color: var(--teal-deep);
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: var(--teal);
+  --bs-btn-disabled-border-color: var(--teal);
+}
+
+.btn-outline-teal {
+  --bs-btn-color: var(--teal-deep);
+  --bs-btn-border-color: rgba(45, 156, 138, 0.45);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--teal);
+  --bs-btn-hover-border-color: var(--teal);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--teal-deep);
+  --bs-btn-active-border-color: var(--teal-deep);
+  --bs-btn-disabled-color: var(--teal);
+  --bs-btn-disabled-border-color: var(--teal);
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.letter-spacing {
+  letter-spacing: 0.08em;
+}
+
+.hero-panel {
+  position: relative;
+  z-index: 1;
+  animation: rise 0.65s ease both;
+}
+
+.memo-card {
+  position: relative;
+  z-index: 1;
+  border-radius: 0.35rem 0.35rem 1rem 1rem !important;
+  transform-origin: center top;
+  animation: pop-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.memo-card:hover {
+  transform: translateY(-4px) rotate(-0.35deg);
+}
+
+.memo-card.is-editing {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+  box-shadow: 0 0.75rem 1.75rem rgba(40, 50, 60, 0.16) !important;
+}
+
+.memo-card.is-editing:hover {
+  transform: none;
+}
+
+.memo-preview {
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.55;
+  color: #33403c;
+}
+
+.memo-field {
+  background: rgba(255, 255, 255, 0.55) !important;
+  border-color: rgba(0, 0, 0, 0.08) !important;
+}
+
+.memo-field:focus {
+  background: rgba(255, 255, 255, 0.85) !important;
+  border-color: var(--teal) !important;
+  box-shadow: 0 0 0 0.2rem rgba(45, 156, 138, 0.2) !important;
+}
+
+.empty-state {
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.72) !important;
+  backdrop-filter: blur(8px);
+  animation: rise 0.5s ease both;
+}
+
+.input-group-text,
+.form-control {
+  border-color: #c9d5d0;
+}
+
+.form-control:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 0.2rem rgba(45, 156, 138, 0.2);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
